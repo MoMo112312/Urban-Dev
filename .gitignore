@@ -1,0 +1,19 @@
+gitignore
+# Roblox Studio place, model, and lock files
+*.rbxl
+*.rbxlx
+*.rbxm
+*.rbxmx
+*.rbxl.lock
+*.rbxlx.lock
+
+# Rojo generated files and build output
+/build
+/snapshots
+sourcemap.json
+
+# OS and editor clutter
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
